@@ -1,0 +1,6 @@
+{
+  "name": "Sahil Artistry Salon",
+  "description": "Premium luxury beauty salon in Kolkata offering world-class beauty, hair, bridal and makeup services with an integrated luxury booking system and automated AI beauty consultant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

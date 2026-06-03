@@ -1,0 +1,22 @@
+# Netlify configuration file for SAHIL ARTISTRY SALON
+# Enables continuous deployment and full-stack severless capabilities
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Proxy API routes to the serverless Express wrapper
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+# Fallback for client-side single page app routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

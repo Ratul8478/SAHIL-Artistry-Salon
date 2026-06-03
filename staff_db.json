@@ -1,0 +1,32 @@
+[
+  {
+    "email": "sahil@sahilartistry.com",
+    "password": "SahilRoyKolkata2026!",
+    "name": "Sahil Roy",
+    "role": "Founder & Master Celebrity Makeup Artist"
+  },
+  {
+    "email": "priya@sahilartistry.com",
+    "password": "PriyaHairDesign2026!",
+    "name": "Priya Sen",
+    "role": "Senior Editorial Hair Artisan"
+  },
+  {
+    "email": "rohan@sahilartistry.com",
+    "password": "RohanColorSpecialist!",
+    "name": "Rohan Banerjee",
+    "role": "Couture Hair Color Therapist"
+  },
+  {
+    "email": "ahana@sahilartistry.com",
+    "password": "AhanaSkinCareLuxury!",
+    "name": "Ahana Das",
+    "role": "Clinical Dermo-Aesthetician"
+  },
+  {
+    "email": "mrratul0609@gmail.com",
+    "password": "RatulKolkata2026!",
+    "name": "Ratul Sen",
+    "role": "Tester / General Administrator"
+  }
+]
